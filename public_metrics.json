@@ -1,25 +1,25 @@
 {
-  "last_updated": "2026-12-22T13:00:01.872272+00:00",
+  "last_updated": "2026-12-23T13:00:01.888352+00:00",
   "windows": {
     "yesterday": {
-      "ticket_count": 8,
-      "avg_first_touch_minutes": 6.0,
-      "avg_time_to_close_hours": 0.6
+      "ticket_count": 6,
+      "avg_first_touch_minutes": 11.9,
+      "avg_time_to_close_hours": 0.4
     },
     "1_week": {
-      "ticket_count": 27,
-      "avg_first_touch_minutes": 18.5,
-      "avg_time_to_close_hours": 4.1
+      "ticket_count": 29,
+      "avg_first_touch_minutes": 14.8,
+      "avg_time_to_close_hours": 3.1
     },
     "1_month": {
-      "ticket_count": 116,
-      "avg_first_touch_minutes": 11.9,
-      "avg_time_to_close_hours": 6.2
+      "ticket_count": 120,
+      "avg_first_touch_minutes": 12.0,
+      "avg_time_to_close_hours": 6.4
     },
     "3_month": {
-      "ticket_count": 448,
-      "avg_first_touch_minutes": 8.9,
-      "avg_time_to_close_hours": 5.7
+      "ticket_count": 447,
+      "avg_first_touch_minutes": 9.0,
+      "avg_time_to_close_hours": 5.8
     }
   }
 }
